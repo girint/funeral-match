@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>모심재(齋) · 모시는 집 — 클론 코딩 연습</title>
+<title>장례매치 — 좋은 장례 업체와 연결해 드립니다</title>
 <meta name="description" content="빈소 없이 가족끼리 조용히 모시는 무빈소 장례 사이트의 클론 코딩 연습 페이지입니다.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,15 +14,15 @@
 
 <header class="site-header" id="top">
   <div class="container header-inner">
-    <a class="logo" href="#top" aria-label="모심재 홈">
-      <span class="seal" aria-hidden="true">齋</span>
-      <span class="logo-text">모심재<small>모시는 집</small></span>
+    <a class="logo" href="#top" aria-label="장례매치 홈">
+      <span class="seal" aria-hidden="true">장</span>
+      <span class="logo-text">장례매치<small>FUNERAL MATCH</small></span>
     </a>
     <nav class="main-nav" aria-label="주요 메뉴">
       <a href="#about">무빈소 장례란</a><a href="#products">상품·가격</a><a href="#compare">상품 비교</a>
       <a href="#process">진행 절차</a><a href="#calculator">비용 계산기</a><a href="#faq">자주 묻는 질문</a>
     </nav>
-    <a class="header-cta" href="tel:01000000000">전화 상담 010-0000-0000</a>
+    <a class="header-cta" href="#contact">상담 신청</a>
     <button class="nav-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false"><span></span><span></span><span></span></button>
   </div>
   <nav class="mobile-nav" aria-label="모바일 메뉴">
@@ -57,7 +57,7 @@
           </dl>
         </div>
         <div class="hero-actions">
-          <a class="btn btn-gold" href="tel:01000000000">전화 상담하기</a>
+          <a class="btn btn-gold" href="#contact">상담 신청하기</a>
           <a class="btn btn-outline-light" href="#products">145만 원 구성 보기</a>
         </div>
       </div>
@@ -437,15 +437,19 @@
     <div class="section-head">
       <p class="eyebrow gold">연락처 남기기</p>
       <h2>상담이 필요하시면 <span class="gold-text">남겨 주세요</span></h2>
-      <p>급한 상황이라면 전화가 가장 빠릅니다. <a href="tel:01000000000"><strong>010-0000-0000</strong></a></p>
+      <p>지금은 베타 운영 중입니다. 연락처를 남겨 주시면 확인 후 순서대로 연락드립니다.</p>
     </div>
-    <form class="contact-form card" id="contact-form" novalidate>
-      <label class="field"><span>이름</span><input type="text" name="name" autocomplete="name" placeholder="홍길동"></label>
-      <label class="field"><span>연락처</span><input type="tel" name="phone" autocomplete="tel" placeholder="010-0000-0000"></label>
+    <form class="contact-form card" id="contact-form" name="consult" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thanks.html">
+      <input type="hidden" name="form-name" value="consult">
+      <p hidden><label>이 칸은 비워 두세요 <input name="bot-field"></label></p>
+      <label class="field"><span>이름</span><input type="text" name="name" autocomplete="name" placeholder="홍길동" required></label>
+      <label class="field"><span>연락처</span><input type="tel" name="phone" autocomplete="tel" placeholder="010-0000-0000" required></label>
+      <label class="field"><span>지역</span><input type="text" name="region" placeholder="예: 수원시 팔달구"></label>
       <label class="field"><span>문의 내용</span><textarea name="message" rows="4" placeholder="궁금한 점이나 현재 상황을 적어 주세요."></textarea></label>
       <button class="btn btn-gold block" type="submit">연락 요청하기</button>
       <p class="form-notice" id="form-notice" role="status" hidden></p>
-      <p class="calc-note">이 페이지는 클론 코딩 연습용이라 입력한 내용이 어디로도 전송되지 않습니다.</p>
+      <label class="field"><span><input type="checkbox" name="privacy" required> 상담 연락을 위해 이름·연락처를 수집하는 데 동의합니다.</span></label>
+      <p class="calc-note">베타 단계라 신청이 곧 예약 확정은 아닙니다. 가까운 업체 매칭이 가능한지 확인한 뒤 안내드립니다.</p>
     </form>
   </div>
 </section>
@@ -457,7 +461,7 @@
     <h2>혼자 고민하지 마세요.<br><span class="gold-text">차분히 안내</span>해 드립니다</h2>
     <p>비용부터 절차까지, 궁금한 점을 먼저 물어보셔도 됩니다. 상담만으로 계약이 되지 않습니다.</p>
     <div class="hero-actions">
-      <a class="btn btn-gold" href="tel:01000000000">전화 상담 010-0000-0000</a>
+      <a class="btn btn-gold" href="#contact">상담 신청하기</a>
       <a class="btn btn-outline-light" href="#calculator">비용 먼저 계산하기</a>
     </div>
   </div>
@@ -466,16 +470,14 @@
 
 <footer class="site-footer">
   <div class="container">
-    <p class="footer-logo"><span class="seal" aria-hidden="true">齋</span> 모심재 · 모시는 집</p>
-    <p>빈소 없이 가족끼리 조용히 모시는 무빈소 장례 · 후불제</p>
-    <p>전화 상담 <a href="tel:01000000000">010-0000-0000</a></p>
-    <p class="footer-note">이 페이지는 학습 목적의 클론 코딩 연습 결과물이며, 공식 사이트와 관련이 없습니다.
-    원본: <a href="https://mosimjae.co.kr/" target="_blank" rel="noopener noreferrer">mosimjae.co.kr</a></p>
+    <p class="footer-logo"><span class="seal" aria-hidden="true">장</span> 장례매치 · Funeral Match</p>
+    <p>좋은 장례 업체와 연결해 비용 부담을 줄이는 서비스를 준비하고 있습니다.</p>
+    <p class="footer-note">현재 베타 운영 중입니다. 페이지의 가격 구성은 참고용 예시이며, 실제 비용과 가능 여부는 지역·업체 확인 후 안내드립니다.</p>
   </div>
 </footer>
 
 <div class="sticky-cta" aria-label="빠른 상담">
-  <a class="sticky-call" href="tel:01000000000">전화 상담</a>
+  <a class="sticky-call" href="#contact">상담 신청</a>
   <a class="sticky-view" href="#products">145만 원 구성</a>
 </div>
 

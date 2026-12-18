@@ -187,15 +187,19 @@
   var notice = document.getElementById('form-notice');
   if (!form || !notice) return;
   form.addEventListener('submit', function (event) {
-    event.preventDefault();
     var name = form.elements.name.value.trim();
     var phone = form.elements.phone.value.trim();
     notice.hidden = false;
     if (!name || !phone) {
-      notice.textContent = '이름과 연락처를 입력해 주세요. (연습용 페이지라 실제로 전송되지는 않습니다.)';
+      event.preventDefault();
+      notice.textContent = '이름과 연락처를 입력해 주세요.';
       return;
     }
-    notice.textContent = name + '님, 입력해 주셔서 감사합니다. 이 페이지는 클론 코딩 연습용이라 내용이 전송되지 않았으니, 실제 상담은 전화 010-0000-0000으로 연락해 주세요.';
-    form.reset();
+    if (location.hostname.indexOf('githack') !== -1) {
+      event.preventDefault();
+      notice.textContent = '미리보기 주소에서는 신청이 전송되지 않습니다. 배포된 서비스 주소에서 신청해 주세요.';
+      return;
+    }
+    notice.textContent = '신청을 보내고 있습니다…';
   });
 })();
