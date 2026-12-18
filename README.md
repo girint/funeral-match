@@ -55,7 +55,10 @@
 
 ## 실행 방법
 
-브라우저에서 `index.html`을 열면 됩니다. 또는 간단한 정적 서버로:
+바로 보기: https://raw.githack.com/girint/funeral-match/main/index.html
+(GitHub Pages를 쓰지 않고 레포 파일을 그대로 렌더링하는 미리보기 주소입니다.)
+
+브라우저에서 `index.html`을 열어도 됩니다. 또는 간단한 정적 서버로:
 
 ```bash
 python3 -m http.server 8000
