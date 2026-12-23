@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>상담신청 — 장례매치</title>
+<meta name="description" content="장례매치는 좋은 장례 업체와 연결해 비용 부담을 줄이는 서비스를 준비하고 있습니다. 무빈소 장례 구성과 예상 비용을 확인하고 상담을 신청하세요.">
+<meta property="og:title" content="장례매치 — 좋은 장례 업체와 연결해 드립니다">
+<meta property="og:description" content="빈소 없이 가족끼리 조용히 모시는 무빈소 장례, 정찰가 구성과 비용 계산기를 확인하세요.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://funeral-match.netlify.app/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600;700;900&family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="container header-inner">
+    <a class="logo" href="index.html" aria-label="장례매치 홈">
+      <span class="seal" aria-hidden="true">장</span>
+      <span class="logo-text">장례매치<small>FUNERAL MATCH</small></span>
+    </a>
+    <nav class="main-nav" aria-label="주요 메뉴"><a href="index.html">홈</a><a href="intro.html">장례소개</a><a href="process.html">진행절차</a><a href="pricing.html">가격비교</a></nav>
+    <a class="header-cta" href="consult.html">상담 신청</a>
+    <button class="nav-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+  <nav class="mobile-nav" aria-label="모바일 메뉴"><a href="index.html">홈</a><a href="intro.html">장례소개</a><a href="process.html">진행절차</a><a href="pricing.html">가격비교</a><a href="consult.html">상담신청</a></nav>
+</header>
+
+<main>
+<section class="section light" id="contact">
+  <div class="container narrow">
+    <div class="section-head">
+      <p class="eyebrow gold">연락처 남기기</p>
+      <h2>상담이 필요하시면 <span class="gold-text">남겨 주세요</span></h2>
+      <p>지금은 베타 운영 중입니다. 연락처를 남겨 주시면 확인 후 순서대로 연락드립니다.</p>
+    </div>
+    <form class="contact-form card" id="contact-form" name="consult" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thanks.html">
+      <input type="hidden" name="form-name" value="consult">
+      <p hidden><label>이 칸은 비워 두세요 <input name="bot-field"></label></p>
+      <label class="field"><span>이름</span><input type="text" name="name" autocomplete="name" placeholder="홍길동" required></label>
+      <label class="field"><span>연락처</span><input type="tel" name="phone" autocomplete="tel" placeholder="010-0000-0000" required></label>
+      <label class="field"><span>지역</span><input type="text" name="region" placeholder="예: 수원시 팔달구"></label>
+      <label class="field"><span>문의 내용</span><textarea name="message" rows="4" placeholder="궁금한 점이나 현재 상황을 적어 주세요."></textarea></label>
+      <button class="btn btn-gold block" type="submit">연락 요청하기</button>
+      <p class="form-notice" id="form-notice" role="status" hidden></p>
+      <label class="field"><span><input type="checkbox" name="privacy" required> 상담 연락을 위해 이름·연락처를 수집하는 데 동의합니다.</span></label>
+      <p class="calc-note">베타 단계라 신청이 곧 예약 확정은 아닙니다. 가까운 업체 매칭이 가능한지 확인한 뒤 안내드립니다.</p>
+    </form>
+  </div>
+</section>
+
+<!-- Final CTA -->
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p class="footer-logo"><span class="seal" aria-hidden="true">장</span> 장례매치 · Funeral Match</p>
+    <p>좋은 장례 업체와 연결해 비용 부담을 줄이는 서비스를 준비하고 있습니다.</p>
+    <p class="footer-note">현재 베타 운영 중입니다. 페이지의 가격 구성은 참고용 예시이며, 실제 비용과 가능 여부는 지역·업체 확인 후 안내드립니다.</p>
+  </div>
+</footer>
+
+<div class="sticky-cta" aria-label="빠른 상담">
+  <a class="sticky-call" href="consult.html">상담 신청</a>
+  <a class="sticky-view" href="pricing.html">145만 원 구성</a>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

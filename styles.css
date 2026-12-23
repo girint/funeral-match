@@ -297,3 +297,12 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
   html{scroll-behavior:auto}
   *{transition:none!important}
 }
+
+/* ===== Page menu (home) ===== */
+.main-nav a.active{color:var(--gold,#C9A15E);font-weight:700}
+.menu-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;max-width:760px;margin:0 auto}
+.menu-card{display:block;padding:28px 24px;border:1px solid #E7DECF;border-radius:18px;background:#fff;text-decoration:none;color:#1E2A3A;transition:border-color .2s,transform .2s}
+.menu-card:hover{border-color:#C9A15E;transform:translateY(-2px)}
+.menu-card strong{display:block;font-family:'Noto Serif KR',serif;font-size:22px;margin-bottom:8px}
+.menu-card span{font-size:14px;color:#5A6B7E;line-height:1.5}
+@media(max-width:640px){.menu-grid{grid-template-columns:1fr}}

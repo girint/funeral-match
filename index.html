@@ -4,7 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>장례매치 — 좋은 장례 업체와 연결해 드립니다</title>
-<meta name="description" content="빈소 없이 가족끼리 조용히 모시는 무빈소 장례 사이트의 클론 코딩 연습 페이지입니다.">
+<meta name="description" content="장례매치는 좋은 장례 업체와 연결해 비용 부담을 줄이는 서비스를 준비하고 있습니다. 무빈소 장례 구성과 예상 비용을 확인하고 상담을 신청하세요.">
+<meta property="og:title" content="장례매치 — 좋은 장례 업체와 연결해 드립니다">
+<meta property="og:description" content="빈소 없이 가족끼리 조용히 모시는 무빈소 장례, 정찰가 구성과 비용 계산기를 확인하세요.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://funeral-match.netlify.app/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600;700;900&family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
@@ -14,25 +18,18 @@
 
 <header class="site-header" id="top">
   <div class="container header-inner">
-    <a class="logo" href="#top" aria-label="장례매치 홈">
+    <a class="logo" href="index.html" aria-label="장례매치 홈">
       <span class="seal" aria-hidden="true">장</span>
       <span class="logo-text">장례매치<small>FUNERAL MATCH</small></span>
     </a>
-    <nav class="main-nav" aria-label="주요 메뉴">
-      <a href="#about">무빈소 장례란</a><a href="#products">상품·가격</a><a href="#compare">상품 비교</a>
-      <a href="#process">진행 절차</a><a href="#calculator">비용 계산기</a><a href="#faq">자주 묻는 질문</a>
-    </nav>
-    <a class="header-cta" href="#contact">상담 신청</a>
+    <nav class="main-nav" aria-label="주요 메뉴"><a href="index.html" class="active">홈</a><a href="intro.html">장례소개</a><a href="process.html">진행절차</a><a href="pricing.html">가격비교</a></nav>
+    <a class="header-cta" href="consult.html">상담 신청</a>
     <button class="nav-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false"><span></span><span></span><span></span></button>
   </div>
-  <nav class="mobile-nav" aria-label="모바일 메뉴">
-    <a href="#about">무빈소 장례란</a><a href="#products">상품·가격</a><a href="#compare">상품 비교</a>
-    <a href="#process">진행 절차</a><a href="#calculator">비용 계산기</a><a href="#faq">자주 묻는 질문</a><a href="#contact">연락처 남기기</a>
-  </nav>
+  <nav class="mobile-nav" aria-label="모바일 메뉴"><a href="index.html">홈</a><a href="intro.html">장례소개</a><a href="process.html">진행절차</a><a href="pricing.html">가격비교</a><a href="consult.html">상담신청</a></nav>
 </header>
 
 <main>
-<!-- Hero -->
 <section class="hero">
   <div class="container">
     <div class="hero-card">
@@ -57,8 +54,8 @@
           </dl>
         </div>
         <div class="hero-actions">
-          <a class="btn btn-gold" href="#contact">상담 신청하기</a>
-          <a class="btn btn-outline-light" href="#products">145만 원 구성 보기</a>
+          <a class="btn btn-gold" href="consult.html">상담 신청하기</a>
+          <a class="btn btn-outline-light" href="pricing.html">145만 원 구성 보기</a>
         </div>
       </div>
     </div>
@@ -72,397 +69,28 @@
 </section>
 
 <!-- About -->
-<section class="section light" id="about">
+<section class="section light" id="menu">
   <div class="container">
     <div class="section-head">
-      <p class="eyebrow gold">무빈소 장례란</p>
-      <h2>빈소를 차리지 않는<br><span class="gold-text">새로운 배웅</span>의 방식</h2>
-      <p>무빈소 장례는 장례식장에 빈소를 마련하지 않고, 가족이 모여 입관과 발인을 치르는 간소한 장례입니다.
-      조문 응대와 음식 준비에 쓰던 시간과 비용을 줄이는 대신, 고인과 마지막 시간을 오롯이 가족끼리 보낼 수 있습니다.</p>
+      <p class="eyebrow gold">무엇이 궁금하세요</p>
+      <h2>필요한 내용만 <span class="gold-text">골라 보세요</span></h2>
     </div>
-    <div class="grid grid-3">
-      <article class="card"><div class="card-visual v1" aria-hidden="true">✿</div><h3>가족 중심</h3><p>조문객 맞이보다 가족의 애도와 작별 인사에 집중합니다. 작은 규모라 일정 조율도 수월합니다.</p></article>
-      <article class="card"><div class="card-visual v2" aria-hidden="true">◐</div><h3>비용 절감</h3><p>빈소 임대료와 접객 비용이 빠지니 전체 장례비가 크게 낮아집니다. 구성은 정찰가로 공개합니다.</p></article>
-      <article class="card"><div class="card-visual v3" aria-hidden="true">☾</div><h3>짧고 단정한 절차</h3><p>운구부터 화장, 봉안까지 필요한 단계만 순서대로 진행해 몸과 마음의 부담을 덜어 드립니다.</p></article>
-    </div>
-    <dl class="stat-band">
-      <div><dd>20.0%</dd><dt>간소한 장례를 택하는<br>비율이 늘고 있는 추세</dt></div>
-      <div><dd>1~2일</dd><dt>무빈소 장례의<br>일반적인 진행 기간</dt></div>
-      <div><dd>0원</dd><dt>사전에 내는<br>선납금·월 납입금</dt></div>
-      <div><dd>후정산</dd><dt>장례를 마친 뒤<br>내역 확인 후 결제</dt></div>
-    </dl>
+    <nav class="menu-grid" aria-label="내용 바로가기">
+      <a class="menu-card" href="intro.html"><strong>장례소개</strong><span>무빈소 장례가 무엇인지, 어떤 경우에 가능한지</span></a>
+      <a class="menu-card" href="process.html"><strong>진행절차</strong><span>상담부터 봉안·정산까지 일곱 단계</span></a>
+      <a class="menu-card" href="pricing.html"><strong>가격비교</strong><span>상품 구성 비교와 1분 비용 계산기</span></a>
+      <a class="menu-card" href="consult.html"><strong>상담신청</strong><span>연락처를 남기면 확인 후 연락드립니다</span></a>
+    </nav>
   </div>
 </section>
-
-<!-- Products -->
-<section class="section cream" id="products">
-  <div class="container">
-    <div class="section-head">
-      <p class="eyebrow gold">상품·가격</p>
-      <h2>필요에 맞게 고르는 <span class="gold-text">두 가지 구성</span></h2>
-      <p>두 상품 모두 후불제로 진행하며, 표시된 가격은 기본 구성 기준입니다. 지역과 선택 항목에 따라 달라질 수 있습니다.</p>
-    </div>
-    <div class="grid grid-2 product-grid">
-      <article class="product-card featured">
-        <div class="product-visual pv1" aria-hidden="true"><span class="badge">추천</span><svg viewBox="0 0 200 200" class="pv-flower"><g fill="none" stroke="currentColor"><circle cx="100" cy="100" r="14"/><path d="M100 14c13 24 13 46 0 68-13-22-13-44 0-68z"/><path d="M100 186c-13-24-13-46 0-68 13 22 13 44 0 68z"/><path d="M14 100c24-13 46-13 68 0-22 13-44 13-68 0z"/><path d="M186 100c-24 13-46 13-68 0 22-13 44-13 68 0z"/></g></svg></div>
-        <div class="product-body">
-          <p class="kicker">가족끼리 조용히</p>
-          <h3>무빈소 장례</h3>
-          <p class="price">145<em>만 원</em></p>
-          <p class="product-desc">빈소 없이 가족끼리 모여 치르는 간소한 장례입니다. 입관·발인·화장까지 핵심 절차를 모두 포함합니다.</p>
-          <ul class="chip-list"><li>운구·안치</li><li>염습·입관</li><li>관·수의</li><li>장례지도사</li><li>리무진</li><li>화장 동행</li></ul>
-          <a class="btn btn-gold block" href="#calculator" data-product-link="mubinso">이 상품으로 계산하기</a>
-        </div>
-      </article>
-      <article class="product-card">
-        <div class="product-visual pv2" aria-hidden="true"><span class="badge muted">표준 구성</span><svg viewBox="0 0 200 200" class="pv-flower"><g fill="none" stroke="currentColor"><circle cx="100" cy="100" r="14"/><path d="M100 14c13 24 13 46 0 68-13-22-13-44 0-68z"/><path d="M100 186c-13-24-13-46 0-68 13 22 13 44 0 68z"/><path d="M14 100c24-13 46-13 68 0-22 13-44 13-68 0z"/><path d="M186 100c-24 13-46 13-68 0 22-13 44-13 68 0z"/></g></svg></div>
-        <div class="product-body">
-          <p class="kicker">조문을 받는 전통 방식</p>
-          <h3>표준 3일장</h3>
-          <p class="price">233<em>만 원</em></p>
-          <p class="product-desc">빈소를 차려 조문을 받는 전통적인 3일장 구성입니다. 조문객이 많을 때 적합합니다.</p>
-          <ul class="chip-list"><li>빈소·제단</li><li>염습·입관</li><li>관·수의</li><li>접객 도우미</li><li>리무진·버스</li><li>발인 동행</li></ul>
-          <a class="btn btn-outline block" href="#calculator" data-product-link="standard">이 상품으로 계산하기</a>
-        </div>
-      </article>
-    </div>
-
-    <div class="section-head sub">
-      <p class="eyebrow gold">포함 품목과 정찰가</p>
-      <h2 class="h2-sm">무엇이 <span class="gold-text">포함</span>되는지 공개합니다</h2>
-    </div>
-    <div class="tabs" role="tablist" aria-label="품목 구분">
-      <button class="tab active" type="button" role="tab" aria-selected="true" data-tab="included">포함 품목</button>
-      <button class="tab" type="button" role="tab" aria-selected="false" data-tab="options">선택·추가 품목</button>
-    </div>
-    <div class="tab-panel" id="panel-included">
-      <div class="grid grid-3 item-grid">
-        <div class="item-card"><span>운구·안치</span><strong>포함</strong></div>
-        <div class="item-card"><span>관·수의</span><strong>포함</strong></div>
-        <div class="item-card"><span>염습·입관</span><strong>포함</strong></div>
-        <div class="item-card"><span>장례지도사·도우미</span><strong>포함</strong></div>
-        <div class="item-card"><span>리무진 차량</span><strong>포함</strong></div>
-        <div class="item-card"><span>화장 동행·봉안 안내</span><strong>포함</strong></div>
-      </div>
-    </div>
-    <div class="tab-panel" id="panel-options" hidden>
-      <div class="option-rows">
-        <div class="option-row"><span>관외 운구</span><small>km당</small><strong>2,000원</strong></div>
-        <div class="option-row"><span>리무진 추가</span><small>1대</small><strong>40만 원</strong></div>
-        <div class="option-row"><span>남자 상복</span><small>1벌</small><strong>4만 원</strong></div>
-        <div class="option-row"><span>여자 상복</span><small>1벌</small><strong>2만 원</strong></div>
-        <div class="option-row deduction"><span>리무진 미사용 시 공제</span><small>기본 차량 제외</small><strong>−40만 원</strong></div>
-        <div class="option-row"><span>꽃 장식·제물</span><small>선택</small><strong>상담 후 안내</strong></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- Compare -->
-<section class="section light" id="compare">
-  <div class="container narrow">
-    <div class="section-head">
-      <p class="eyebrow gold">두 상품 비교</p>
-      <h2>한눈에 보는 <span class="gold-text">차이</span></h2>
-    </div>
-    <div class="table-card">
-      <table class="compare-table">
-        <thead><tr><th scope="col">구분</th><th scope="col" class="recommended">무빈소 장례</th><th scope="col">표준 3일장</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">기본 가격</th><td><strong>145만 원</strong></td><td><strong>233만 원</strong></td></tr>
-          <tr><th scope="row">빈소</th><td>없음</td><td>장례식장 빈소 사용</td></tr>
-          <tr><th scope="row">조문</th><td>가족 중심, 조문 생략</td><td>조문객 맞이 가능</td></tr>
-          <tr><th scope="row">기간</th><td>1~2일</td><td>3일</td></tr>
-          <tr><th scope="row">접객 음식</th><td>없음</td><td>선택 가능</td></tr>
-          <tr><th scope="row">결제</th><td colspan="2">선납금 없이 장례 후 후정산</td></tr>
-        </tbody>
-      </table>
-    </div>
-  </div>
-</section>
-
-<!-- Press -->
-<section class="section cream" id="press">
-  <div class="container">
-    <div class="section-head">
-      <p class="eyebrow gold">언론 보도</p>
-      <h2>간소해지는 <span class="gold-text">장례 문화</span></h2>
-      <p>가족끼리 조용히 치르는 장례가 늘면서, 비용과 절차를 투명하게 공개하는 방식이 주목받고 있습니다.</p>
-    </div>
-    <div class="grid grid-3">
-      <article class="card press-card"><p class="press-tag">장례 문화</p><h3>빈소 없는 장례, 선택이 늘다</h3><p>조문 중심에서 가족 중심 애도로 장례의 무게중심이 옮겨 가고 있다는 보도가 이어지고 있습니다.</p></article>
-      <article class="card press-card"><p class="press-tag">비용 투명성</p><h3>정찰가 공개가 신뢰를 만든다</h3><p>품목별 가격을 먼저 공개하는 방식이 유족의 불안과 분쟁을 줄인다는 평가를 받습니다.</p></article>
-      <article class="card press-card"><p class="press-tag">후불제</p><h3>선납 없는 후불 상조</h3><p>매달 납입하는 선불 상조 대신, 이용한 만큼만 뒤에 내는 후불 방식이 대안으로 거론됩니다.</p></article>
-    </div>
-  </div>
-</section>
-
-<!-- Process -->
-<section class="section light" id="process">
-  <div class="container">
-    <div class="section-head">
-      <p class="eyebrow gold">진행 절차</p>
-      <h2>일곱 단계로 <span class="gold-text">차분하게</span></h2>
-      <p>상담부터 봉안과 정산까지, 각 단계에서 누가 무엇을 하는지 미리 알려 드립니다.</p>
-    </div>
-    <ol class="process-grid">
-      <li class="process-card"><span class="step-badge">1</span><p class="time-label">임종 직후</p><h3>상담·접수</h3><p>상담 신청으로 상황을 알려 주시면 상품과 일정을 함께 정하고 비용을 먼저 안내합니다.</p><span class="actor-chip">가족 · 상담원</span></li>
-      <li class="process-card"><span class="step-badge">2</span><p class="time-label">당일</p><h3>고인 운구·안치</h3><p>병원이나 자택에서 고인을 모셔 와 안치실에 모십니다.</p><span class="actor-chip">운구팀</span></li>
-      <li class="process-card"><span class="step-badge">3</span><p class="time-label">당일~다음 날</p><h3>염습·입관</h3><p>고인을 정성껏 닦고 수의를 입혀 관에 모십니다. 가족이 마지막 인사를 나눕니다.</p><span class="actor-chip">장례지도사 · 가족</span></li>
-      <li class="process-card"><span class="step-badge">4</span><p class="time-label">입관 후</p><h3>가족 모임</h3><p>빈소 대신 가족이 모여 고인을 추억하고 발인 일정을 확인합니다.</p><span class="actor-chip">가족</span></li>
-      <li class="process-card"><span class="step-badge">5</span><p class="time-label">발인일</p><h3>발인·운구</h3><p>리무진으로 화장장까지 모십니다. 관외 이동 시 거리만큼만 추가됩니다.</p><span class="actor-chip">장례지도사</span></li>
-      <li class="process-card"><span class="step-badge">6</span><p class="time-label">발인일</p><h3>화장·수습</h3><p>화장 절차를 동행하며 유골 수습까지 함께합니다.</p><span class="actor-chip">장례지도사 · 가족</span></li>
-      <li class="process-card wide"><span class="step-badge">7</span><p class="time-label">마무리</p><h3>봉안·후정산</h3><p>봉안당이나 자연장지를 안내하고, 모든 절차가 끝난 뒤 내역을 확인해 정산합니다.</p><span class="actor-chip">가족 · 상담원</span></li>
-    </ol>
-  </div>
-</section>
-
-<!-- Cost structure -->
-<section class="section dark" id="cost">
-  <div class="container narrow">
-    <div class="section-head on-dark">
-      <p class="eyebrow gold light">장례비용 구조</p>
-      <h2>비용은 <span class="gold-text">세 갈래</span>로 나뉩니다</h2>
-      <p>세 갈래를 나눠 보여 드리니, 어디에 얼마가 쓰이는지 장례 전에도 끝난 뒤에도 확인할 수 있습니다.</p>
-    </div>
-    <div class="cost-stack">
-      <article class="cost-row"><span class="cost-num">01</span><div><h3>상품 비용</h3><p>관·수의, 지도사, 차량 등 장례 진행에 필요한 기본 구성의 정찰가입니다.</p></div></article>
-      <article class="cost-row"><span class="cost-num">02</span><div><h3>시설 비용</h3><p>안치실, 화장장, 봉안 시설 이용료처럼 시설에 직접 내는 비용입니다.</p></div></article>
-      <article class="cost-row"><span class="cost-num">03</span><div><h3>선택 비용</h3><p>상복, 추가 차량, 꽃 장식처럼 가족이 고른 항목만 더해집니다.</p></div></article>
-    </div>
-  </div>
-</section>
-
-<!-- Calculator -->
-<section class="section cream" id="calculator">
-  <div class="container narrow">
-    <div class="section-head">
-      <p class="eyebrow gold">1분 장례비용 계산기</p>
-      <h2>예상 비용을 <span class="gold-text">바로 확인</span>하세요</h2>
-      <p>상품과 선택 항목을 고르면 예상 총액이 즉시 계산됩니다. 실제 비용은 지역과 상황에 따라 달라질 수 있습니다.</p>
-    </div>
-    <form class="calc card" id="calc-form" novalidate>
-      <fieldset>
-        <legend>상품 선택</legend>
-        <div class="toggle-row" role="radiogroup" aria-label="상품 선택">
-          <label class="toggle-card">
-            <input type="radio" name="product" value="1450000" data-name="무빈소 장례" data-key="mubinso" checked>
-            <span><strong>무빈소 장례</strong><small>145만 원</small></span>
-          </label>
-          <label class="toggle-card">
-            <input type="radio" name="product" value="2330000" data-name="표준 3일장" data-key="standard">
-            <span><strong>표준 3일장</strong><small>233만 원</small></span>
-          </label>
-        </div>
-      </fieldset>
-
-      <div class="slider-field">
-        <div class="field-head"><label for="distance-range">관외 운구 거리</label><span class="field-value"><output id="distance-output">0</output> km · km당 2,000원</span></div>
-        <input type="range" id="distance-range" min="0" max="300" step="5" value="0">
-        <div class="slider-scale"><span>0km</span><span>150km</span><span>300km</span></div>
-      </div>
-
-      <div class="stepper-grid">
-        <div class="stepper-field">
-          <span class="stepper-label">리무진 추가 <small>1대 40만 원</small></span>
-          <div class="stepper"><button type="button" data-step="-1" data-target="limousine" aria-label="리무진 줄이기">−</button><input type="number" id="limousine" min="0" max="10" value="0" inputmode="numeric" aria-label="리무진 추가 대수"><button type="button" data-step="1" data-target="limousine" aria-label="리무진 늘리기">+</button></div>
-        </div>
-        <div class="stepper-field">
-          <span class="stepper-label">남자 상복 <small>1벌 4만 원</small></span>
-          <div class="stepper"><button type="button" data-step="-1" data-target="male-suit" aria-label="남자 상복 줄이기">−</button><input type="number" id="male-suit" min="0" max="30" value="0" inputmode="numeric" aria-label="남자 상복 벌수"><button type="button" data-step="1" data-target="male-suit" aria-label="남자 상복 늘리기">+</button></div>
-        </div>
-        <div class="stepper-field">
-          <span class="stepper-label">여자 상복 <small>1벌 2만 원</small></span>
-          <div class="stepper"><button type="button" data-step="-1" data-target="female-suit" aria-label="여자 상복 줄이기">−</button><input type="number" id="female-suit" min="0" max="30" value="0" inputmode="numeric" aria-label="여자 상복 벌수"><button type="button" data-step="1" data-target="female-suit" aria-label="여자 상복 늘리기">+</button></div>
-        </div>
-      </div>
-
-      <label class="check-row">
-        <input type="checkbox" id="no-limousine">
-        <span>기본 리무진을 사용하지 않겠습니다 <small>(−40만 원 공제)</small></span>
-      </label>
-
-      <div class="calc-result" aria-live="polite">
-        <ul class="calc-lines" id="calc-lines"></ul>
-        <div class="calc-total"><span>예상 총액</span><strong id="calc-total">1,450,000원</strong></div>
-        <p class="calc-note">시설 이용료(안치·화장·봉안)는 포함되지 않은 예상 금액입니다.</p>
-      </div>
-    </form>
-  </div>
-</section>
-
-<!-- Special cases -->
-<section class="section light" id="special">
-  <div class="container">
-    <div class="grid grid-2">
-      <article class="card big-card">
-        <p class="eyebrow gold">요양병원·요양원</p>
-        <h3>시설에서 임종하신 경우</h3>
-        <p>요양병원이나 요양원에서 돌아가신 경우에도 운구부터 화장까지 같은 절차로 모실 수 있습니다.
-        시설에서 필요한 서류와 이동 동선을 먼저 확인해 가족이 헤매지 않도록 안내합니다.</p>
-      </article>
-      <article class="card big-card">
-        <p class="eyebrow gold">무연고 장례</p>
-        <h3>연고가 없는 분의 장례</h3>
-        <p>가족을 찾기 어려운 분도 존엄하게 배웅받을 수 있어야 합니다. 지자체 공영장례 절차와
-        연계되는 경우의 진행 방식과 필요한 확인 사항을 차근차근 설명해 드립니다.</p>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- Promise checklist -->
-<section class="section cream" id="promise">
-  <div class="container">
-    <div class="section-head">
-      <p class="eyebrow gold">비용 약속</p>
-      <h2>이렇게 <span class="gold-text">약속</span>합니다</h2>
-    </div>
-    <ul class="checklist">
-      <li><span class="check-icon" aria-hidden="true">✓</span><div><strong>정찰가 공개</strong><p>품목별 가격을 장례 전에 먼저 알려 드립니다.</p></div></li>
-      <li><span class="check-icon" aria-hidden="true">✓</span><div><strong>선납금 없음</strong><p>미리 내는 돈이나 매달 내는 납입금이 없습니다.</p></div></li>
-      <li><span class="check-icon" aria-hidden="true">✓</span><div><strong>후정산</strong><p>장례가 끝난 뒤 실제 내역을 확인하고 결제합니다.</p></div></li>
-      <li><span class="check-icon" aria-hidden="true">✓</span><div><strong>강요 없는 선택</strong><p>추가 품목은 가족이 원할 때만, 정해진 가격으로 더합니다.</p></div></li>
-      <li><span class="check-icon" aria-hidden="true">✓</span><div><strong>내역서 제공</strong><p>어디에 얼마가 쓰였는지 항목별로 정리해 드립니다.</p></div></li>
-      <li><span class="check-icon" aria-hidden="true">✓</span><div><strong>상담만으로 계약 없음</strong><p>미리 알아보는 상담만으로 어떤 의무도 생기지 않습니다.</p></div></li>
-    </ul>
-  </div>
-</section>
-
-<!-- Postpaid vs prepaid -->
-<section class="section light" id="postpaid">
-  <div class="container narrow">
-    <div class="section-head">
-      <p class="eyebrow gold">후불제 vs 선불 상조</p>
-      <h2>내 방식에 맞는 <span class="gold-text">쪽</span>은?</h2>
-    </div>
-    <div class="table-card">
-      <table class="compare-table">
-        <thead><tr><th scope="col">구분</th><th scope="col" class="recommended">후불제</th><th scope="col">선불 상조</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">납입 방식</th><td>장례 후 한 번에 정산</td><td>수년간 매달 납입</td></tr>
-          <tr><th scope="row">선납금</th><td>0원</td><td>가입 시부터 납입</td></tr>
-          <tr><th scope="row">해지 부담</th><td>계약 자체가 없어 부담 없음</td><td>해지 시 환급 조건 확인 필요</td></tr>
-          <tr><th scope="row">가격 확정</th><td>이용 시점의 정찰가</td><td>가입 시점 상품 기준</td></tr>
-          <tr><th scope="row">이런 분께</th><td>미리 묶이고 싶지 않은 분</td><td>미리 준비해 두고 싶은 분</td></tr>
-        </tbody>
-      </table>
-    </div>
-  </div>
-</section>
-
-<!-- After / corporate -->
-<section class="section cream" id="after">
-  <div class="container">
-    <div class="grid grid-2">
-      <article class="card big-card">
-        <p class="eyebrow gold">장례 후</p>
-        <h3>장례가 끝난 뒤에도</h3>
-        <p>사망신고, 상속과 재산 정리, 봉안 이후의 제례까지 장례 뒤에 챙길 일이 많습니다.
-        필요한 행정 절차의 순서를 정리해 드리고, 궁금한 점은 상담 신청으로 이어서 물어볼 수 있습니다.</p>
-      </article>
-      <article class="card big-card">
-        <p class="eyebrow gold">기업 상조</p>
-        <h3>임직원·단체를 위한 구성</h3>
-        <p>회사나 단체가 임직원의 가족상을 지원할 수 있도록, 단체 전용 구성과 정산 방식을 상담해 드립니다.
-        선납 없이 실제 이용 건만 정산하는 방식도 가능합니다.</p>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- Guide -->
-<section class="section light" id="guide">
-  <div class="container">
-    <div class="section-head">
-      <p class="eyebrow gold">장례 가이드</p>
-      <h2>미리 알아 두면 <span class="gold-text">좋은 것들</span></h2>
-      <p>장례 전후에 자주 찾는 정보를 모았습니다.</p>
-    </div>
-    <div class="grid grid-3">
-      <article class="card guide-card"><div class="card-visual v1" aria-hidden="true">49</div><h3>49재 날짜 계산</h3><p>돌아가신 날부터 세는 49재 날짜를 어떻게 계산하는지 정리한 가이드입니다.</p><span class="guide-link">준비 중</span></article>
-      <article class="card guide-card"><div class="card-visual v2" aria-hidden="true">✉</div><h3>부고 문구</h3><p>상황에 맞는 부고 문자 예시와 보낼 때 지켜야 할 예의를 모은 가이드입니다.</p><span class="guide-link">준비 중</span></article>
-      <article class="card guide-card"><div class="card-visual v3" aria-hidden="true">☾</div><h3>손 없는 날</h3><p>이사·장례 날짜를 정할 때 참고하는 손 없는 날의 뜻과 확인 방법을 소개합니다.</p><span class="guide-link">준비 중</span></article>
-    </div>
-  </div>
-</section>
-
-<!-- FAQ -->
-<section class="section cream" id="faq">
-  <div class="container narrow">
-    <div class="section-head">
-      <p class="eyebrow gold">자주 묻는 질문</p>
-      <h2>궁금한 점을 <span class="gold-text">모았습니다</span></h2>
-    </div>
-    <div class="faq-list">
-      <div class="faq-item open">
-        <button class="faq-q" type="button" aria-expanded="true">무빈소 장례는 조문을 아예 못 받나요?<span class="faq-icon" aria-hidden="true"></span></button>
-        <div class="faq-a"><p>빈소를 차리지 않으니 공식적인 조문은 생략하는 것이 일반적입니다. 가까운 분께는 가족 모임 시간에 맞춰 짧게 인사하는 방식으로 조율할 수 있습니다.</p></div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-q" type="button" aria-expanded="false">145만 원에 무엇이 포함되나요?<span class="faq-icon" aria-hidden="true"></span></button>
-        <div class="faq-a"><p>운구·안치, 관·수의와 염습·입관, 장례지도사, 리무진 차량, 화장 동행 등 기본 절차가 포함됩니다. 안치실·화장장 같은 시설 이용료는 별도로 시설에 납부합니다.</p></div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-q" type="button" aria-expanded="false">정말 선납금이 없나요?<span class="faq-icon" aria-hidden="true"></span></button>
-        <div class="faq-a"><p>네. 가입비나 월 납입금 없이, 장례를 모두 마친 뒤 내역을 확인하고 정산하는 후불 방식입니다.</p></div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-q" type="button" aria-expanded="false">어느 지역까지 가능한가요?<span class="faq-icon" aria-hidden="true"></span></button>
-        <div class="faq-a"><p>기본 운구는 정해진 권역 안에서 진행하고, 권역을 벗어나는 거리는 km당 2,000원으로 계산합니다. 정확한 가능 여부는 상담에서 확인해 드립니다.</p></div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-q" type="button" aria-expanded="false">요양병원에서 돌아가셔도 되나요?<span class="faq-icon" aria-hidden="true"></span></button>
-        <div class="faq-a"><p>가능합니다. 시설에서 필요한 확인과 서류를 먼저 안내하고, 운구부터 화장·봉안까지 같은 순서로 모십니다.</p></div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-q" type="button" aria-expanded="false">상복이나 차량을 추가할 수 있나요?<span class="faq-icon" aria-hidden="true"></span></button>
-        <div class="faq-a"><p>네. 남자 상복 1벌 4만 원, 여자 상복 1벌 2만 원, 리무진 추가 1대 40만 원으로 정찰 안내합니다. 기본 리무진을 쓰지 않으면 40만 원을 공제합니다.</p></div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-q" type="button" aria-expanded="false">결제는 언제, 어떻게 하나요?<span class="faq-icon" aria-hidden="true"></span></button>
-        <div class="faq-a"><p>모든 절차가 끝난 뒤 항목별 내역서를 확인하신 다음 정산합니다. 결제 수단과 시점은 상담 때 미리 안내합니다.</p></div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-q" type="button" aria-expanded="false">미리 상담만 받아도 되나요?<span class="faq-icon" aria-hidden="true"></span></button>
-        <div class="faq-a"><p>물론입니다. 임종이 임박했거나 미리 알아보고 싶은 경우, 비용과 절차를 먼저 설명해 드립니다. 상담만으로 계약이 되지 않습니다.</p></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- Contact -->
-<section class="section light" id="contact">
-  <div class="container narrow">
-    <div class="section-head">
-      <p class="eyebrow gold">연락처 남기기</p>
-      <h2>상담이 필요하시면 <span class="gold-text">남겨 주세요</span></h2>
-      <p>지금은 베타 운영 중입니다. 연락처를 남겨 주시면 확인 후 순서대로 연락드립니다.</p>
-    </div>
-    <form class="contact-form card" id="contact-form" name="consult" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thanks.html">
-      <input type="hidden" name="form-name" value="consult">
-      <p hidden><label>이 칸은 비워 두세요 <input name="bot-field"></label></p>
-      <label class="field"><span>이름</span><input type="text" name="name" autocomplete="name" placeholder="홍길동" required></label>
-      <label class="field"><span>연락처</span><input type="tel" name="phone" autocomplete="tel" placeholder="010-0000-0000" required></label>
-      <label class="field"><span>지역</span><input type="text" name="region" placeholder="예: 수원시 팔달구"></label>
-      <label class="field"><span>문의 내용</span><textarea name="message" rows="4" placeholder="궁금한 점이나 현재 상황을 적어 주세요."></textarea></label>
-      <button class="btn btn-gold block" type="submit">연락 요청하기</button>
-      <p class="form-notice" id="form-notice" role="status" hidden></p>
-      <label class="field"><span><input type="checkbox" name="privacy" required> 상담 연락을 위해 이름·연락처를 수집하는 데 동의합니다.</span></label>
-      <p class="calc-note">베타 단계라 신청이 곧 예약 확정은 아닙니다. 가까운 업체 매칭이 가능한지 확인한 뒤 안내드립니다.</p>
-    </form>
-  </div>
-</section>
-
-<!-- Final CTA -->
 <section class="final-cta">
   <div class="container">
     <p class="eyebrow gold light">지금 상담하세요</p>
     <h2>혼자 고민하지 마세요.<br><span class="gold-text">차분히 안내</span>해 드립니다</h2>
     <p>비용부터 절차까지, 궁금한 점을 먼저 물어보셔도 됩니다. 상담만으로 계약이 되지 않습니다.</p>
     <div class="hero-actions">
-      <a class="btn btn-gold" href="#contact">상담 신청하기</a>
-      <a class="btn btn-outline-light" href="#calculator">비용 먼저 계산하기</a>
+      <a class="btn btn-gold" href="consult.html">상담 신청하기</a>
+      <a class="btn btn-outline-light" href="pricing.html#calculator">비용 먼저 계산하기</a>
     </div>
   </div>
 </section>
@@ -477,8 +105,8 @@
 </footer>
 
 <div class="sticky-cta" aria-label="빠른 상담">
-  <a class="sticky-call" href="#contact">상담 신청</a>
-  <a class="sticky-view" href="#products">145만 원 구성</a>
+  <a class="sticky-call" href="consult.html">상담 신청</a>
+  <a class="sticky-view" href="pricing.html">145만 원 구성</a>
 </div>
 
 <script src="script.js"></script>
