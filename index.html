@@ -11,7 +11,8 @@
 <meta property="og:url" content="https://funeral-match.netlify.app/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600;700;900&family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Serif+KR:wght@500;600;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -19,7 +20,7 @@
 <header class="site-header" id="top">
   <div class="container header-inner">
     <a class="logo" href="index.html" aria-label="장례매치 홈">
-      <span class="seal" aria-hidden="true">장</span>
+      <span class="seal" aria-hidden="true"><svg viewBox="0 0 44 28" fill="none"><path d="M7 21 C 16 6, 28 6, 37 14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="7" cy="21" r="3.4" fill="currentColor"/><circle cx="37" cy="14" r="4.6" class="seal-lantern"/></svg></span>
       <span class="logo-text">장례매치<small>FUNERAL MATCH</small></span>
     </a>
     <nav class="main-nav" aria-label="주요 메뉴"><a href="index.html" class="active">홈</a><a href="intro.html">장례소개</a><a href="process.html">진행절차</a><a href="pricing.html">가격비교</a></nav>
@@ -31,38 +32,56 @@
 
 <main>
 <section class="hero">
-  <div class="container">
-    <div class="hero-card">
-      <div class="hero-art" aria-hidden="true">
-        <svg class="hero-flower f1" viewBox="0 0 200 200"><g fill="none" stroke="currentColor" stroke-width="1"><circle cx="100" cy="100" r="14"/><circle cx="100" cy="100" r="34" stroke-dasharray="3 6"/><path d="M100 10c14 26 14 50 0 72-14-22-14-46 0-72z"/><path d="M100 190c-14-26-14-50 0-72 14 22 14 46 0 72z"/><path d="M10 100c26-14 50-14 72 0-22 14-46 14-72 0z"/><path d="M190 100c-26 14-50 14-72 0 22-14 46-14 72 0z"/><path d="M36 36c28 8 44 24 52 52-28-8-44-24-52-52z"/><path d="M164 164c-28-8-44-24-52-52 28 8 44 24 52 52z"/><path d="M164 36c-8 28-24 44-52 52 8-28 24-44 52-52z"/><path d="M36 164c8-28 24-44 52-52-8 28-24 44-52 52z"/></g></svg>
-        <svg class="hero-flower f2" viewBox="0 0 200 200"><g fill="none" stroke="currentColor" stroke-width="1"><circle cx="100" cy="100" r="12"/><path d="M100 16c12 23 12 44 0 64-12-20-12-41 0-64z"/><path d="M100 184c-12-23-12-44 0-64 12 20 12 41 0 64z"/><path d="M16 100c23-12 44-12 64 0-20 12-41 12-64 0z"/><path d="M184 100c-23 12-44 12-64 0 20-12 41-12 64 0z"/></g></svg>
-        <div class="incense"><span></span><span></span><span></span></div>
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">무빈소 장례 · 후불제</p>
+      <h1>빈소 없이,<br>가족끼리<br>조용히 모십니다</h1>
+      <p class="hero-lead">조문객을 맞이하는 큰 빈소 대신, 가까운 가족만 모여 고인을 배웅하는 방식입니다.
+      필요한 것만 정찰가로 구성해 부담을 낮추고, 결제는 장례가 끝난 뒤에 합니다.</p>
+      <div class="hero-actions">
+        <a class="btn btn-gold" href="consult.html">상담 신청하기</a>
+        <a class="btn btn-outline" href="pricing.html">145만 원 구성 보기</a>
       </div>
-      <div class="hero-inner">
-        <p class="eyebrow gold light">무빈소 장례 · 후불제</p>
-        <p class="hero-badge">선납금 없이, 장례 후 정산</p>
-        <h1>빈소 없이,<br><span class="gold-text">가족끼리</span> 조용히 모십니다</h1>
-        <p class="hero-lead">조문객을 맞이하는 큰 빈소 대신, 가까운 가족만 모여 고인을 배웅하는 방식입니다.<br class="br-pc">
-        필요한 것만 정찰가로 구성해 부담을 낮추고, 결제는 장례가 끝난 뒤에 합니다.</p>
-        <div class="hero-price-card">
-          <p class="hero-price-label">무빈소 장례</p>
-          <p class="hero-price">145<em>만 원</em></p>
-          <dl class="hero-mini-stats">
-            <div><dt>선납금</dt><dd>0원</dd></div>
-            <div><dt>월 납입금</dt><dd>0원</dd></div>
-            <div><dt>결제</dt><dd>후정산</dd></div>
-          </dl>
-        </div>
-        <div class="hero-actions">
-          <a class="btn btn-gold" href="consult.html">상담 신청하기</a>
-          <a class="btn btn-outline-light" href="pricing.html">145만 원 구성 보기</a>
-        </div>
-      </div>
+      <p class="hero-note">선납금 없이, 장례 후 정산합니다. 상담만으로 계약이 되지 않습니다.</p>
     </div>
+    <div class="hero-art" aria-hidden="true">
+      <svg class="lantern-scene" viewBox="0 0 520 560" fill="none">
+        <defs>
+          <radialGradient id="glow" cx="50%" cy="42%" r="55%">
+            <stop offset="0%" stop-color="#F5C542" stop-opacity=".55"/>
+            <stop offset="55%" stop-color="#F5C542" stop-opacity=".18"/>
+            <stop offset="100%" stop-color="#F5C542" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <circle cx="330" cy="235" r="182" fill="url(#glow)"/>
+        <!-- 잇는 선: 가족의 점에서 업체의 등불로 -->
+        <path class="path-line" d="M58 492 C 150 400, 205 470, 268 372 C 305 314, 318 300, 330 262" stroke="#7C8B6F" stroke-width="2.5" stroke-dasharray="1 9" stroke-linecap="round"/>
+        <circle cx="58" cy="492" r="7" fill="#2A2519"/>
+        <circle cx="58" cy="492" r="15" stroke="#2A2519" stroke-width="1.4" opacity=".35"/>
+        <!-- 등불 -->
+        <line x1="330" y1="18" x2="330" y2="118" stroke="#2A2519" stroke-width="2.4"/>
+        <rect x="302" y="118" width="56" height="12" rx="3" fill="#2A2519"/>
+        <path d="M292 130 h76 l14 118 a10 10 0 0 1 -10 12 h-84 a10 10 0 0 1 -10 -12 z" fill="#F8E3AC" stroke="#2A2519" stroke-width="2.4"/>
+        <path d="M310 132 v126 M330 132 v128 M350 132 v126" stroke="#E3B94E" stroke-width="2"/>
+        <circle cx="330" cy="196" r="17" fill="#F5C542"/>
+        <circle cx="330" cy="196" r="30" stroke="#E3B94E" stroke-width="1.6" opacity=".7"/>
+        <rect x="306" y="260" width="48" height="10" rx="3" fill="#2A2519"/>
+        <line x1="330" y1="270" x2="330" y2="306" stroke="#2A2519" stroke-width="2.2"/>
+        <circle cx="330" cy="314" r="5" fill="#D9A62E"/>
+        <!-- 먼 점들 -->
+        <circle cx="120" cy="150" r="3.5" fill="#7C8B6F" opacity=".65"/>
+        <circle cx="452" cy="120" r="3" fill="#7C8B6F" opacity=".5"/>
+        <circle cx="468" cy="330" r="4" fill="#D9A62E" opacity=".6"/>
+        <circle cx="96" cy="320" r="3" fill="#D9A62E" opacity=".55"/>
+      </svg>
+      <p class="hero-art-caption">가족과 좋은 업체 사이,<br>그 길을 잇는 등불이 되겠습니다</p>
+    </div>
+  </div>
+  <div class="container">
     <dl class="stats-strip">
-      <div><dd>145만 원</dd><dt>무빈소 장례 기본가</dt></div>
-      <div><dd>0원</dd><dt>선납금</dt></div>
-      <div><dd>0원</dd><dt>월 납입금</dt></div>
+      <div><dd>145<em>만 원</em></dd><dt>무빈소 장례 기본가 · 참고용 예시</dt></div>
+      <div><dd>0<em>원</em></dd><dt>선납금</dt></div>
+      <div><dd>0<em>원</em></dd><dt>월 납입금</dt></div>
       <div><dd>후정산</dd><dt>장례 후 내역 확인</dt></div>
     </dl>
   </div>
@@ -76,10 +95,10 @@
       <h2>필요한 내용만 <span class="gold-text">골라 보세요</span></h2>
     </div>
     <nav class="menu-grid" aria-label="내용 바로가기">
-      <a class="menu-card" href="intro.html"><strong>장례소개</strong><span>무빈소 장례가 무엇인지, 어떤 경우에 가능한지</span></a>
-      <a class="menu-card" href="process.html"><strong>진행절차</strong><span>상담부터 봉안·정산까지 일곱 단계</span></a>
-      <a class="menu-card" href="pricing.html"><strong>가격비교</strong><span>상품 구성 비교와 1분 비용 계산기</span></a>
-      <a class="menu-card" href="consult.html"><strong>상담신청</strong><span>연락처를 남기면 확인 후 연락드립니다</span></a>
+      <a class="menu-card" href="intro.html"><span class="menu-num" aria-hidden="true">1</span><strong>장례소개</strong><span>무빈소 장례가 무엇인지, 어떤 경우에 가능한지</span></a>
+      <a class="menu-card" href="process.html"><span class="menu-num" aria-hidden="true">2</span><strong>진행절차</strong><span>상담부터 봉안·정산까지 일곱 단계</span></a>
+      <a class="menu-card" href="pricing.html"><span class="menu-num" aria-hidden="true">3</span><strong>가격비교</strong><span>상품 구성 비교와 1분 비용 계산기</span></a>
+      <a class="menu-card" href="consult.html"><span class="menu-num" aria-hidden="true">4</span><strong>상담신청</strong><span>연락처를 남기면 확인 후 연락드립니다</span></a>
     </nav>
   </div>
 </section>
@@ -98,7 +117,7 @@
 
 <footer class="site-footer">
   <div class="container">
-    <p class="footer-logo"><span class="seal" aria-hidden="true">장</span> 장례매치 · Funeral Match</p>
+    <p class="footer-logo"><span class="seal" aria-hidden="true"><svg viewBox="0 0 44 28" fill="none"><path d="M7 21 C 16 6, 28 6, 37 14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="7" cy="21" r="3.4" fill="currentColor"/><circle cx="37" cy="14" r="4.6" class="seal-lantern"/></svg></span> 장례매치 · Funeral Match</p>
     <p>좋은 장례 업체와 연결해 비용 부담을 줄이는 서비스를 준비하고 있습니다.</p>
     <p class="footer-note">현재 베타 운영 중입니다. 페이지의 가격 구성은 참고용 예시이며, 실제 비용과 가능 여부는 지역·업체 확인 후 안내드립니다.</p>
   </div>
