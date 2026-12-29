@@ -53,26 +53,28 @@
             <stop offset="100%" stop-color="#F5C542" stop-opacity="0"/>
           </radialGradient>
         </defs>
-        <circle cx="330" cy="235" r="182" fill="url(#glow)"/>
+        <circle class="lantern-glow" cx="330" cy="235" r="182" fill="url(#glow)"/>
         <!-- 잇는 선: 가족의 점에서 업체의 등불로 -->
         <path class="path-line" d="M58 492 C 150 400, 205 470, 268 372 C 305 314, 318 300, 330 262" stroke="#7C8B6F" stroke-width="2.5" stroke-dasharray="1 9" stroke-linecap="round"/>
         <circle cx="58" cy="492" r="7" fill="#2A2519"/>
         <circle cx="58" cy="492" r="15" stroke="#2A2519" stroke-width="1.4" opacity=".35"/>
         <!-- 등불 -->
+        <g class="lantern-sway">
         <line x1="330" y1="18" x2="330" y2="118" stroke="#2A2519" stroke-width="2.4"/>
         <rect x="302" y="118" width="56" height="12" rx="3" fill="#2A2519"/>
         <path d="M292 130 h76 l14 118 a10 10 0 0 1 -10 12 h-84 a10 10 0 0 1 -10 -12 z" fill="#F8E3AC" stroke="#2A2519" stroke-width="2.4"/>
         <path d="M310 132 v126 M330 132 v128 M350 132 v126" stroke="#E3B94E" stroke-width="2"/>
-        <circle cx="330" cy="196" r="17" fill="#F5C542"/>
-        <circle cx="330" cy="196" r="30" stroke="#E3B94E" stroke-width="1.6" opacity=".7"/>
+        <circle class="lantern-flame" cx="330" cy="196" r="17" fill="#F5C542"/>
+        <circle class="lantern-halo" cx="330" cy="196" r="30" stroke="#E3B94E" stroke-width="1.6" opacity=".7"/>
         <rect x="306" y="260" width="48" height="10" rx="3" fill="#2A2519"/>
         <line x1="330" y1="270" x2="330" y2="306" stroke="#2A2519" stroke-width="2.2"/>
         <circle cx="330" cy="314" r="5" fill="#D9A62E"/>
+        </g>
         <!-- 먼 점들 -->
-        <circle cx="120" cy="150" r="3.5" fill="#7C8B6F" opacity=".65"/>
-        <circle cx="452" cy="120" r="3" fill="#7C8B6F" opacity=".5"/>
-        <circle cx="468" cy="330" r="4" fill="#D9A62E" opacity=".6"/>
-        <circle cx="96" cy="320" r="3" fill="#D9A62E" opacity=".55"/>
+        <circle class="twinkle t1" cx="120" cy="150" r="3.5" fill="#7C8B6F" opacity=".65"/>
+        <circle class="twinkle t2" cx="452" cy="120" r="3" fill="#7C8B6F" opacity=".5"/>
+        <circle class="twinkle t3" cx="468" cy="330" r="4" fill="#D9A62E" opacity=".6"/>
+        <circle class="twinkle t4" cx="96" cy="320" r="3" fill="#D9A62E" opacity=".55"/>
       </svg>
       <p class="hero-art-caption">가족과 좋은 업체 사이,<br>그 길을 잇는 등불이 되겠습니다</p>
     </div>
